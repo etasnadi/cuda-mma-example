@@ -1,0 +1,7 @@
+A minimal single-warp example of using MMA.
+
+* Uses ldmatrix to load from shmem
+* Saves result directly to global memory
+
+Compile:
+nvcc -arch=compute_70 cuda-mma.cu
